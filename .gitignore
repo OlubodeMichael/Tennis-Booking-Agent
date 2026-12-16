@@ -19,6 +19,9 @@ env/
 .env
 .env.*
 
+# Local court data
+/data/
+
 # Test, type, and lint caches
 .pytest_cache/
 .mypy_cache/
